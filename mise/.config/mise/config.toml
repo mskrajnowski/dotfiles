@@ -15,8 +15,14 @@ jq = "latest"
 massren = "latest"
 mergiraf = "latest"
 ripgrep = "latest"
-sbx = { version = "latest", asset_pattern = "DockerSandboxes-linux.tar.gz" }
 starship = "latest"
 usage = "latest"
 uv = "latest"
 yq = "latest"
+
+[tools.sbx]
+version = "latest"
+
+[tools.sbx.platforms]
+linux-x64 = { asset_pattern = "DockerSandboxes-linux-amd64.tar.gz" }
+linux-arm64 = { asset_pattern = "DockerSandboxes-linux-arm64.tar.gz" }
